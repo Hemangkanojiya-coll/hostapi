@@ -1,0 +1,15 @@
+# Node dependencies
+node_modules/
+
+# Environment variables (MongoDB URL, JWT secrets etc.)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# System files
+.DS_Store
+Thumbs.db

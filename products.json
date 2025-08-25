@@ -1,0 +1,11 @@
+[
+  { "name": "Laptop", "price": 45000, "featured": true, "company": "TechCorp" },
+  { "name": "Smartphone", "price": 15000, "featured": false, "company": "GadgetPro" },
+  { "name": "Headphones", "price": 2500, "featured": true, "company": "SoundWave" },
+  { "name": "Smartwatch", "price": 7000, "featured": false, "company": "TimeTech" },
+  { "name": "Camera", "price": 28000, "featured": true, "company": "PhotoSnap" },
+  { "name": "Tablet", "price": 18000, "featured": false, "company": "GadgetPro" },
+  { "name": "Bluetooth Speaker", "price": 3500, "featured": true, "company": "SoundWave" },
+  { "name": "Gaming Console", "price": 30000, "featured": true, "company": "GameTech" },
+  { "name": "External Hard Drive", "price": 5000, "featured": false, "company": "DataStore" }
+]
